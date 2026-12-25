@@ -5,4 +5,4 @@ Un compteur simple en HTML, CSS et JavaScript.
 - Bouton **-** pour diminuer
 
 ## Utilisation
-Ouvre `Compteur.html` dans un navigateur.
+[Ouvrir le Compteur dans un navigateur] (https://ayam-ade.github.io/Compteur/)
